@@ -1,0 +1,7 @@
+# operon_pdk v0.1 has NO third-party dependencies.
+# It runs on CPython 3.8+ standard library only (math, dataclasses, typing).
+#
+# The v0.2 surrogate-training stack (DFT/TCAD/SPICE -> NN, see
+# docs/operon_pnn_architecture_v0.1.md) will add: numpy, torch, and a GNN
+# library (e.g. e3nn / MACE). Those are intentionally NOT required here so the
+# v0.1 diagnostic runs anywhere with zero install.
